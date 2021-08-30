@@ -15,7 +15,7 @@
 ### Epic
 
 
-## Rare
+### Rare
 
 
-## Common
+### Common
